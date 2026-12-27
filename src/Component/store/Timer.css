@@ -1,0 +1,41 @@
+.timer-container {
+  border: 2px solid black;
+  width: 400px;
+  margin: 100px auto;
+  text-align: center;
+  padding: 30px;
+  border-radius: 15px;
+  background: white;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+}
+
+.timer-container h1 {
+  margin-bottom: 20px;
+}
+
+.timer-container h2 {
+  font-size: 3rem;
+  margin-bottom: 25px;
+}
+
+.btn-group {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.btn-group button {
+  background-color: blue;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.3s ease;
+}
+
+.btn-group button:hover {
+  background-color: darkblue;
+  transform: translateY(-2px);
+}
